@@ -1,0 +1,27 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Gradle / Java
+backend/.gradle/
+backend/build/
+backend/target/
+*.class
+
+# Env
+.env
+.env.*
+
+# OMX
+.omx/
+.omx/context/*.tmp
+
+# Codex local
+.codex/
+
+# Local scratch
+hello.md
